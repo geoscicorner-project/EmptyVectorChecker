@@ -1,0 +1,16 @@
+[general]
+name=EmptyVectorChecker
+qgisMinimumVersion=3.28
+description=Finds vector datasets and layers with zero features, with options to mark or delete empty layers.
+version=0.1.4
+author=GeosciCorner-Project
+email=
+about=Scan loaded QGIS vector layers or datasets on disk (FileGDB, GeoPackage, and Shapefile) to identify empty layers.
+category=Vector
+icon=icon.png
+experimental=True
+deprecated=False
+repository=https://github.com/geoscicorner-project/EmptyVectorChecker
+tracker=https://github.com/geoscicorner-project/EmptyVectorChecker/issues
+homepage=https://github.com/geoscicorner-project/EmptyVectorChecker
+tags=vector,empty,featureclass,geopackage,shapefile,filegdb
